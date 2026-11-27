@@ -1,6 +1,6 @@
 Compte rendu — TP Android : Quiz Culture & Monuments en images
 
-Étudiant(e) : Anouar Dario Aissaoui
+Étudiante : Bahri Islem
 
 Thème choisi : Les monuments et la culture générale
 
